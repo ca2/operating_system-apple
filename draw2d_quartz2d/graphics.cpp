@@ -2431,7 +2431,7 @@ static bool cg_context_has_y_flip(CGContextRef context)
    }
 
 
-   double graphics::get_dpix()
+   ::f32 graphics::get_density_dpi()
    {
 
       return 72.0;

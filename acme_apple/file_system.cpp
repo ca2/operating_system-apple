@@ -7,9 +7,12 @@
 #include "framework.h"
 #include "acme/filesystem/filesystem/file_system.h"
 #include "file_system.h"
+#include "acme/filesystem/filesystem/path_system.h"
 
 
 string apple_get_executable_path();
+::e_status ns_cloud_get_data_with_container_id(void ** pp, long & length, const char * path, const char * container);
+::e_status ns_cloud_set_data_with_container_id(const char * path, const char * container, const void * data, long length);
 
 
 namespace acme_apple
@@ -38,6 +41,44 @@ namespace acme_apple
 
       return path;
 
+   }
+
+
+   ::memory file_system::get_app_cloud_data(const ::file::path & path, const char * pszContainerId)
+   {
+      ::string name;
+      ::string container(pszContainerId);
+      path_system()->defer_get_icloud_container_path_name(name, container, path);
+
+      void * data = nullptr;
+      long length = 0;
+      auto status = ns_cloud_get_data_with_container_id(&data, length, name.c_str(), container.c_str());
+      ::memory result;
+      try
+      {
+         if (status.failed())
+            throw ::exception(status);
+         if (data)
+            result.assign(data, length);
+      }
+      catch (...)
+      {
+         ::free(data);
+         throw;
+      }
+      ::free(data);
+      return result;
+   }
+
+
+   void file_system::put_app_cloud_data(const ::file::path & path, const char * pszContainerId, const ::block & block)
+   {
+      ::string name;
+      ::string container(pszContainerId);
+      path_system()->defer_get_icloud_container_path_name(name, container, path);
+      auto status = ns_cloud_set_data_with_container_id(name.c_str(), container.c_str(), block.data(), block.size());
+      if (status.failed())
+         throw ::exception(status);
    }
 
 

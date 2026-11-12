@@ -5,6 +5,7 @@
 //  Created by Camilo Sasuke Tsumanuma on 04/01/18. with tbs in <3
 //
 #include "framework.h"
+#include "icloud_container_access.h"
 #import "NSString+SymlinksAndAliases.h"
 //#import "acme/prototype/prototype/runnable.h"
 #include "acme/constant/data_type.h"

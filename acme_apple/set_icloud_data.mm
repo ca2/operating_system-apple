@@ -14,7 +14,7 @@ void ns_defer_create_folder_at_path(NSString * strFolderPath);
 //::e_status ns_cloud_set_data_with_container_id(const char * psz, const char * psz_iCloudContainerIdentifier, const void * p, long l);
 NSString * ns_get_folder_name(NSString * strPath, int iEatenCount = 1);
 
-::e_status ns_defer_initialize_icloud_container_access();
+#include "icloud_container_access.h"
 
 
 @implementation set_icloud_data

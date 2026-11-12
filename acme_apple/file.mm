@@ -9,7 +9,7 @@
 #include "get_icloud_data.h"
 #include "set_icloud_data.h"
 
-enum_status ns_defer_initialize_icloud_container_access();
+#include "icloud_container_access.h"
 
 
 

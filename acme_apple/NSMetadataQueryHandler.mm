@@ -10,7 +10,7 @@
 #include "acme/constant/status.h"
 
 
-enum_status ns_defer_initialize_icloud_container_access();
+#include "icloud_container_access.h"
 
 
 @implementation NSMetadataQueryHandler

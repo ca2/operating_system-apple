@@ -26,6 +26,9 @@ namespace acme_apple
 
       
       ::file::path module() override;
+
+      ::memory get_app_cloud_data(const ::file::path & path, const char * pszContainerId) override;
+      void put_app_cloud_data(const ::file::path & path, const char * pszContainerId, const ::block & block) override;
       
 
    };

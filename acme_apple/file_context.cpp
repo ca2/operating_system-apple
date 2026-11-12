@@ -10,7 +10,7 @@
 #include "acme/platform/application.h"
 
 
-enum_status ns_defer_initialize_icloud_container_access();
+#include "icloud_container_access.h"
 
 
 namespace acme_apple
@@ -150,7 +150,7 @@ namespace acme_apple
             if(eopen & ::file::e_open_read)
             {
                
-               auto memory = file_system()->get_app_cloud_data(pfile->m_pathName, nullptr);
+               auto memory = file_system()->get_app_cloud_data(pfile->m_pathName, pfile->m_str_iCloudContainerIdentifier);
                
                pfile->get_memory()->assign(memory);
                

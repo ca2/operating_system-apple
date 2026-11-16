@@ -142,11 +142,13 @@ NSString * ns_get_folder_name(NSString * strPath, int iEatenCount = 1);
    
    //auto format = @"%K LIKE %@";
    
-   auto format = @"%K LIKE '*'";
+   auto format = @"%K == %@ OR %K == %@";
 
    //NSPredicate * predicate = [NSPredicate predicateWithFormat: format, NSMetadataItemFSNameKey, filePattern ];
    
-   NSPredicate * predicate = [NSPredicate predicateWithFormat: format, NSMetadataItemFSNameKey ];
+   NSPredicate * predicate = [NSPredicate predicateWithFormat: format,
+      NSMetadataItemFSNameKey, m_url.lastPathComponent,
+      NSMetadataItemFSNameKey, m_strDummy ];
    
    // It is also required to set a search predicate.
    [ self.metadataquery setPredicate: predicate];
@@ -158,10 +160,11 @@ NSString * ns_get_folder_name(NSString * strPath, int iEatenCount = 1);
    while(true)
    {
     
-      [NSThread sleepForTimeInterval: 1.0f];
+      [NSThread sleepForTimeInterval: 0.05];
       
       if(m_bThisIsFirstDeviceAndCanWriteIndexFile)
       {
+         [ self stopQuery ];
        
          return success_none;
          
@@ -171,6 +174,7 @@ NSString * ns_get_folder_name(NSString * strPath, int iEatenCount = 1);
       {
          
          m_data = [ NSData dataWithContentsOfURL : m_url ];
+         [ self stopQuery ];
          
          return ::success;
          
@@ -216,12 +220,12 @@ NSString * ns_get_folder_name(NSString * strPath, int iEatenCount = 1);
     [ [ NSNotificationCenter defaultCenter ] addObserver:self
                                              selector:@selector(queryDidFinishGathering:)
                                                  name:NSMetadataQueryDidFinishGatheringNotification
-                                               object:nil];
+                                               object:self.metadataquery];
     
     [ [ NSNotificationCenter defaultCenter ] addObserver:self
                                              selector:@selector(queryDidUpdate:)
                                                  name:NSMetadataQueryDidUpdateNotification
-                                               object:nil];
+                                               object:self.metadataquery];
     
    [ self.metadataquery enableUpdates];
    
@@ -280,18 +284,13 @@ NSString * ns_get_folder_name(NSString * strPath, int iEatenCount = 1);
     
    NSLog(@"in queryDidFinishGathering:");
 
-   [ self stopQuery ];
-    
+   // Keep this query alive for upload/download updates. Restarting it here
+   // slept five seconds on its serial notification queue and repeated gathering.
+   [ self.metadataquery disableUpdates ];
+
    [ self processResult ];
-   
-   if(!m_bDummyExists || !m_bDummyUploaded)
-   {
-      
-      [ NSThread sleepForTimeInterval: 5.0f];
-    
-      [ self startQuery ];
-      
-   }
+
+   [ self.metadataquery enableUpdates ];
    
 }
 
@@ -342,7 +341,8 @@ NSString * ns_get_folder_name(NSString * strPath, int iEatenCount = 1);
                 
                id downloadStatus = [ result valueForAttribute : NSMetadataUbiquitousItemDownloadingStatusKey ];
                 
-               NSString * strDownloadStatus = downloadStatus != nil ? [downloadStatus stringValue] : nil;
+               NSString * strDownloadStatus = [downloadStatus isKindOfClass:[NSString class]]
+                  ? downloadStatus : nil;
                 
                if(!strDownloadStatus)
                {
@@ -397,17 +397,6 @@ NSString * ns_get_folder_name(NSString * strPath, int iEatenCount = 1);
                 
                m_bDummyHasConflicts = hasConflicts != nil ? [ hasConflicts boolValue ] : NO;
                 
-               if(!m_bDummyHasConflicts && m_bDummyUploaded)
-               {
-                 
-                  if(!m_bIndexExists)
-                  {
-                      
-                     m_bThisIsFirstDeviceAndCanWriteIndexFile = true;
-                      
-                  }
-                   
-               }
                 
             }
 
@@ -417,6 +406,9 @@ NSString * ns_get_folder_name(NSString * strPath, int iEatenCount = 1);
        
    }
     
+   // Decide only after inspecting all results: the dummy may precede the index.
+   m_bThisIsFirstDeviceAndCanWriteIndexFile = !m_bIndexExists
+      && m_bDummyExists && !m_bDummyHasConflicts && m_bDummyUploaded;
    m_iCloudURLsReady = YES;
     
 }

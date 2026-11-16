@@ -530,30 +530,22 @@ void apple_ns_log_main_bundle_info_dictionary()
 
 }
 
-bool g_b_iCloudInitialized = false;
-::enum_status g_estatus_iCloud;
-
-
 ::e_status ns_defer_initialize_icloud_container_access()
 {
+   static dispatch_once_t once;
+   static ::enum_status status = error_icloud_not_available;
 
-   if(g_b_iCloudInitialized)
-   {
-      
-      return g_estatus_iCloud;
-      
-   }
-
-   ns_main_send(^{
-      
-      g_b_iCloudInitialized = true;
+   // NSFileManager's container lookup does not require the AppKit thread.
+   // Startup callers can hold the system lock, which launch notifications on
+   // the main thread also acquire. A synchronous main-thread hop deadlocks.
+   dispatch_once(&once, ^{
       
       if ([ [ NSFileManager defaultManager ] URLForUbiquityContainerIdentifier: nil] != nil)
       {
          
          NSLog(@"iCloud is available\n");
          
-         g_estatus_iCloud = success;
+         status = success;
          
       }
       else
@@ -561,14 +553,17 @@ bool g_b_iCloudInitialized = false;
          
          NSLog(@"This tutorial requires iCloud, but it is not available.\n");
          
-         g_estatus_iCloud = error_icloud_not_available;
+         status = error_icloud_not_available;
          
-         application_send_status(error_icloud_not_available);
+         // Deliver application notifications after leaving the once block.
+         dispatch_async(dispatch_get_main_queue(), ^{
+            application_send_status(error_icloud_not_available);
+         });
          
       }
       
    });
    
-   return g_estatus_iCloud;
+   return status;
 
 }

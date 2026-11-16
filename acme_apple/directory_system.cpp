@@ -728,7 +728,9 @@ namespace acme_apple
                      
                      ::string str_iCloudContainerIdentifier;
                      
-                     str_iCloudContainerIdentifier = strParse;
+                     // get_word consumed the container; strParse now contains
+                     // the folder inside it, not an iCloud container identifier.
+                     str_iCloudContainerIdentifier = path_system()->icloud_container_identifier(strPath);
                      
                      ::string strFolder;
                      

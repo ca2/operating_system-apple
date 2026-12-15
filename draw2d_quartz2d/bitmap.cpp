@@ -241,7 +241,7 @@ void bitmap::update_bitmap_as_image_render_target(
          + (::memsize) point.x * sizeof(color32_t));
       auto ptarget = (::image32_t *)((::u8 *) pimage32);
       
-      ptarget->y_swap_copy(size.cx, size.cy, iScan, psource, iSourceStride);
+      ptarget->y_swap_copy(size.cx, size.cy, iScan, psource, (::i32) iSourceStride);
 
 //      // Preserve Quartz's native premultiplied RGBA pixels and row order.
 //      for(::i32 y = 0; y < size.cy; y++)

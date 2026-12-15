@@ -120,7 +120,7 @@ void cg_context_set_line_width(cg_context_t cgcontext, cg_float fLineWidth);
 void cg_context_draw_text(
       cg_context_t cgcontext,
       const char * text,
-      int cchText,
+      long cchText,
       cg_rect cgrect,
       cg_color_t cgcolor,
       cg_font_t ctfont,
@@ -153,7 +153,7 @@ void cg_image_release(cg_image_t & cgimage);
 cg_size cg_image_get_size(cg_image_t cgimage);
 
 
-cf_string_t create_cf_string(const char * psz, int size);
+cf_string_t create_cf_string(const char * psz, long size);
 void cf_release(cf_string_t & cfstring);
 
 

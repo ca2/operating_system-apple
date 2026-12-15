@@ -22,8 +22,8 @@ CGImageRef CreateRGBAImage(int width, int height)
 
     // RGBA 8-bit per component
     CGBitmapInfo bitmapInfo =
-        kCGImageAlphaPremultipliedLast
-        | kCGBitmapByteOrder32Big;
+        (CGBitmapInfo)kCGImageAlphaPremultipliedLast
+        | (CGBitmapInfo)kCGImageByteOrder32Big;
 
     CGContextRef context =
         CGBitmapContextCreate(

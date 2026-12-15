@@ -11,7 +11,7 @@
 
 
 
-cf_string_t create_cf_string(const char * psz, int size)
+cf_string_t create_cf_string(const char * psz, long size)
 {
    
    CFStringRef cfstr = CFStringCreateWithBytes(

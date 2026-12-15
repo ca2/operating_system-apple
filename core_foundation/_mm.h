@@ -16,7 +16,7 @@
 using namespace core_foundation;
 
 
-cf_string_t create_cf_string(const char * psz, int size);
+cf_string_t create_cf_string(const char * psz, long size);
 void cf_release(cf_string_t & cfstring);
 
 

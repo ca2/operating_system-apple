@@ -41,7 +41,7 @@ namespace core_text
       auto cfstring =
          create_cf_string(
             pszName,
-            (int)strlen(pszName));
+            strlen(pszName));
 
       m_ctfont = ct_font_create_with_name_and_attributes_1(cfstring, fPointSize, iFontWeight, bItalic, bUnderline);
 //

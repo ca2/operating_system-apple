@@ -58,8 +58,8 @@ cg_context_t cg_bitmap_context_create(cg_image_t * pcgimage, void * pdata, cg_si
                          colorSpace,
                          //(bOpaque ?
                          //kCGImageAlphaNoneSkipFirst :
-                         kCGImageAlphaPremultipliedFirst
-                         | kCGBitmapByteOrder32Little);
+                         (CGBitmapInfo)kCGImageAlphaPremultipliedFirst
+                         | (CGBitmapInfo)kCGImageByteOrder32Little);
    
    CGColorSpaceRelease(colorSpace);
    
@@ -583,7 +583,7 @@ cg_context_t cg_bitmap_context_create(cg_image_t * pcgimage, void * pdata, cg_si
 void cg_context_draw_text(
                           cg_context_t cgcontext,
                           const char * text,
-                          int cchText,
+                          long cchText,
                           cg_rect rect,
                           cg_color_t cgcolor,
                           cg_font_t ctfont,

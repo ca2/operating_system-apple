@@ -623,7 +623,7 @@ namespace multimedia
        AudioObjectPropertyAddress theAddress = {
            kAudioHardwarePropertyDefaultOutputDevice,
            kAudioObjectPropertyScopeGlobal,
-           kAudioObjectPropertyElementMaster
+           kAudioObjectPropertyElementMain
        };
 
        UInt32 size = sizeof(AudioDeviceID);

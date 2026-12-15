@@ -42,6 +42,7 @@ namespace core_foundation
          cf_release(m_cfstring);
          
       }
+      
       m_cfstring = create_cf_string(scopedstr.c_str(), scopedstr.length());
    
    }

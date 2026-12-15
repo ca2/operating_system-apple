@@ -77,6 +77,38 @@
 		3B50B47C6EA48EDF017512AC /* ct_font.cpp in Sources */ = {isa = PBXBuildFile; fileRef = C7EFD04C28C65C755287B89E /* ct_font.cpp */; };
 		9FAB9606C6915980EF9E0587 /* ct_font.mm in Sources */ = {isa = PBXBuildFile; fileRef = BB5B6D56DFC52BC0D246F825 /* ct_font.mm */; };
 		AFF79FD5D89E375C4DF4B991 /* libcore_foundation.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 6C61E8454FA8D49783AED96F /* libcore_foundation.dylib */; };
+		56F361C858924D5A9E347E5B /* cg_context.h in Headers */ = {isa = PBXBuildFile; fileRef = 96756B425EE031800E052381 /* cg_context.h */; };
+		77289CFAE6864A3A94AB3874 /* framework.h in Headers */ = {isa = PBXBuildFile; fileRef = 087F97120780D3A6508783D5 /* framework.h */; };
+		B426A52D634846418C93626B /* cg_path.h in Headers */ = {isa = PBXBuildFile; fileRef = AB2A191B7CBFEDECEA196741 /* cg_path.h */; };
+		C726F859E0514D3F955120C3 /* _mm.h in Headers */ = {isa = PBXBuildFile; fileRef = F384773F929BD6DD263EE26E /* _mm.h */; };
+		0AA6317E93264418B1BB7DE1 /* cg_affine_transform.h in Headers */ = {isa = PBXBuildFile; fileRef = D97DD001A6F0E50AD301CB28 /* cg_affine_transform.h */; };
+		7B9CB2770D2B40E9931AE121 /* _.h in Headers */ = {isa = PBXBuildFile; fileRef = A866A3B05994C739367EA854 /* _.h */; };
+		B73FD93F0B3F4A7A9A9E95A5 /* ct_line.h in Headers */ = {isa = PBXBuildFile; fileRef = 1B2F979BA5A342A0FF91AB42 /* ct_line.h */; };
+		3DD638F448124D9987F8A2F7 /* cg_font.h in Headers */ = {isa = PBXBuildFile; fileRef = A8B74F224F1C061C3E9631B3 /* cg_font.h */; };
+		7E667DA3170E42EABBC59A29 /* _struct.h in Headers */ = {isa = PBXBuildFile; fileRef = 0889836C4C09FFD852179F6E /* _struct.h */; };
+		2C592EAC460343E9BDBEB800 /* cg_color.h in Headers */ = {isa = PBXBuildFile; fileRef = 6D4EE412BA9C2A2C0238CF2B /* cg_color.h */; };
+		0962D46CE3824428B59309EC /* _internal.h in Headers */ = {isa = PBXBuildFile; fileRef = 03C5BE0B244BCC9077D761AF /* _internal.h */; };
+		808EDB80676249F29F65BD6D /* ct_font.h in Headers */ = {isa = PBXBuildFile; fileRef = 3178F611DF2CF6DA871E0F4C /* ct_font.h */; };
+		01AA046DD9BF4562976F77AB /* core_graphics.h in Headers */ = {isa = PBXBuildFile; fileRef = 8665DEB7D411B94203C11199 /* core_graphics.h */; };
+		9D41AD9350F441A3961944D4 /* _.cpp in Sources */ = {isa = PBXBuildFile; fileRef = D25C7E84E806F00A6DF8D365 /* _.cpp */; };
+		E0EB2D6FA9584682A100D0B9 /* cg_context.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 8E918B05ACA615E4FD512F55 /* cg_context.cpp */; };
+		9C02DE62A5D447109446A00F /* core_graphics.cpp in Sources */ = {isa = PBXBuildFile; fileRef = F41B886E6D7D6D9F92F61EB0 /* core_graphics.cpp */; };
+		776AA1FA28354741B9DF3A23 /* cg_context.mm in Sources */ = {isa = PBXBuildFile; fileRef = 3F129D9883C3014531C766FE /* cg_context.mm */; };
+		CE4EC0719CE64FE495214A49 /* ct_line.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 542BE8B729ACF71258ED934D /* ct_line.cpp */; };
+		388B656B6ABE435A930DCFF9 /* cg_color.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 04AC45D16361948264806656 /* cg_color.cpp */; };
+		33A6DF57AD7442C5AB3356DF /* framework.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 16FD8F9FF6BB35A4503BC0EE /* framework.cpp */; };
+		D0B0F12EBDD04B42A7008E18 /* ct_font.mm in Sources */ = {isa = PBXBuildFile; fileRef = BB5B6D56DFC52BC0D246F825 /* ct_font.mm */; };
+		D1C4AE592D1C4F6485778F7D /* _factory.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 9C2C7D05E0910E85C9B558D6 /* _factory.cpp */; };
+		C1D3B1802E404ED983F61928 /* cg_affine_transform.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 1DB0CAD3E03AB3E80F631A81 /* cg_affine_transform.cpp */; };
+		625616C356DB4ADAAEEB8C6C /* cg_font.cpp in Sources */ = {isa = PBXBuildFile; fileRef = B463513A936DF223F6D12396 /* cg_font.cpp */; };
+		37963E08A7CD45D1B1A2DF5E /* ct_line.mm in Sources */ = {isa = PBXBuildFile; fileRef = 0E14B2EEBB7C0215C8787D02 /* ct_line.mm */; };
+		553EF3253D5F4086B1302156 /* cg_color.mm in Sources */ = {isa = PBXBuildFile; fileRef = 7D43BE50E65AEDE10B01364E /* cg_color.mm */; };
+		19ADE592CCEC40E785B961E7 /* cg_image.mm in Sources */ = {isa = PBXBuildFile; fileRef = 8D5ABC2CFC7868B3C24269A6 /* cg_image.mm */; };
+		A44B98769A9E4891BFE30046 /* cg_path.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 32C43BBC5647EBDEB91F3AD8 /* cg_path.cpp */; };
+		82393825F7F745269D9ED4C2 /* cg_path.mm in Sources */ = {isa = PBXBuildFile; fileRef = F84CDD8AC08BEEF28A57AFFB /* cg_path.mm */; };
+		B841792BC1424AD8A0DECF9F /* ct_font.cpp in Sources */ = {isa = PBXBuildFile; fileRef = C7EFD04C28C65C755287B89E /* ct_font.cpp */; };
+		5614EBD3463343D6A48BB0E2 /* cg_image.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 1A7C6E3BB158344CF4C79479 /* cg_image.cpp */; };
+		448A0325426D41508F7EF3DE /* cg_font.mm in Sources */ = {isa = PBXBuildFile; fileRef = 352381D82DC5EE186CFEC083 /* cg_font.mm */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -100,6 +132,13 @@
 			proxyType = 2;
 			remoteGlobalIDString = B0F7EE670EC02B071F97433D;
 			remoteInfo = core_foundation;
+		};
+		FE4CB2728EA44E68A47D4355 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = EDBFE69529D51C7A88D74E3E /* static_core_foundation.xcodeproj */;
+			proxyType = 1;
+			remoteGlobalIDString = DEBA597AAE4F45EE975CCCC4;
+			remoteInfo = static_core_foundation;
 		};
 /* End PBXContainerItemProxy section */
 
@@ -151,6 +190,7 @@
 		3178F611DF2CF6DA871E0F4C /* ct_font.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ct_font.h; sourceTree = "<group>"; };
 		C7EFD04C28C65C755287B89E /* ct_font.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = ct_font.cpp; sourceTree = "<group>"; };
 		BB5B6D56DFC52BC0D246F825 /* ct_font.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; path = ct_font.mm; sourceTree = "<group>"; };
+		4CA471244C0E490D968DD1BF /* libstatic_core_graphics.a */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.dylib"; includeInIndex = 0; path = libstatic_core_graphics.a; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -192,6 +232,7 @@
 			children = (
 				15EB91FECCF68F3902EEE5B5 /* libcore_graphics.dylib */,
 				363DBD1B966D569B26662CDC /* libios_core_graphics.a */,
+				4CA471244C0E490D968DD1BF /* libstatic_core_graphics.a */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -305,6 +346,26 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		43A84CF2BA6C4CDA8CF08B2E /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				56F361C858924D5A9E347E5B /* cg_context.h in Headers */,
+				77289CFAE6864A3A94AB3874 /* framework.h in Headers */,
+				B426A52D634846418C93626B /* cg_path.h in Headers */,
+				C726F859E0514D3F955120C3 /* _mm.h in Headers */,
+				0AA6317E93264418B1BB7DE1 /* cg_affine_transform.h in Headers */,
+				7B9CB2770D2B40E9931AE121 /* _.h in Headers */,
+				B73FD93F0B3F4A7A9A9E95A5 /* ct_line.h in Headers */,
+				3DD638F448124D9987F8A2F7 /* cg_font.h in Headers */,
+				7E667DA3170E42EABBC59A29 /* _struct.h in Headers */,
+				2C592EAC460343E9BDBEB800 /* cg_color.h in Headers */,
+				0962D46CE3824428B59309EC /* _internal.h in Headers */,
+				808EDB80676249F29F65BD6D /* ct_font.h in Headers */,
+				01AA046DD9BF4562976F77AB /* core_graphics.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXHeadersBuildPhase section */
 
 /* Begin PBXNativeTarget section */
@@ -350,6 +411,25 @@
 			productReference = 363DBD1B966D569B26662CDC /* libios_core_graphics.a */;
 			productType = "com.apple.product-type.library.dynamic";
 		};
+		9DB698736C1048DBB23251DE /* static_core_graphics */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4DC3FA8DEE7C4DB9A3F59C54 /* Build configuration list for PBXNativeTarget "static_core_graphics" */;
+			buildPhases = (
+				43A84CF2BA6C4CDA8CF08B2E /* Headers */,
+				069592E6FA024C3788FBBD5C /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A11F4F23EBE4401784D567B1 /* PBXTargetDependency */,
+			);
+			name = static_core_graphics;
+			packageProductDependencies = (
+			);
+			productName = core_graphics;
+			productReference = 4CA471244C0E490D968DD1BF /* libstatic_core_graphics.a */;
+			productType = "com.apple.product-type.library.dynamic";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -386,6 +466,7 @@
 			targets = (
 				D53ED1DF3992A01AC2EB04F1 /* core_graphics */,
 				7C24ECAC577CF8F25BD53BD2 /* ios_core_graphics */,
+				9DB698736C1048DBB23251DE /* static_core_graphics */,
 			);
 		};
 /* End PBXProject section */
@@ -496,6 +577,32 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		069592E6FA024C3788FBBD5C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9D41AD9350F441A3961944D4 /* _.cpp in Sources */,
+				E0EB2D6FA9584682A100D0B9 /* cg_context.cpp in Sources */,
+				9C02DE62A5D447109446A00F /* core_graphics.cpp in Sources */,
+				776AA1FA28354741B9DF3A23 /* cg_context.mm in Sources */,
+				CE4EC0719CE64FE495214A49 /* ct_line.cpp in Sources */,
+				388B656B6ABE435A930DCFF9 /* cg_color.cpp in Sources */,
+				33A6DF57AD7442C5AB3356DF /* framework.cpp in Sources */,
+				D0B0F12EBDD04B42A7008E18 /* ct_font.mm in Sources */,
+				D1C4AE592D1C4F6485778F7D /* _factory.cpp in Sources */,
+				C1D3B1802E404ED983F61928 /* cg_affine_transform.cpp in Sources */,
+				625616C356DB4ADAAEEB8C6C /* cg_font.cpp in Sources */,
+				37963E08A7CD45D1B1A2DF5E /* ct_line.mm in Sources */,
+				553EF3253D5F4086B1302156 /* cg_color.mm in Sources */,
+				19ADE592CCEC40E785B961E7 /* cg_image.mm in Sources */,
+				A44B98769A9E4891BFE30046 /* cg_path.cpp in Sources */,
+				82393825F7F745269D9ED4C2 /* cg_path.mm in Sources */,
+				B841792BC1424AD8A0DECF9F /* ct_font.cpp in Sources */,
+				5614EBD3463343D6A48BB0E2 /* cg_image.cpp in Sources */,
+				448A0325426D41508F7EF3DE /* cg_font.mm in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
@@ -508,6 +615,11 @@
 			isa = PBXTargetDependency;
 			name = core_foundation;
 			targetProxy = 423C4F4FFF273821ADDA9149 /* PBXContainerItemProxy */;
+		};
+		A11F4F23EBE4401784D567B1 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = static_core_foundation;
+			targetProxy = FE4CB2728EA44E68A47D4355 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
@@ -606,7 +718,6 @@
 				LIBRARY_SEARCH_PATHS = (
 					"$(inherited)",
 					"$(WorkspaceDir)/operating_system",
-					"$(WorkspaceDir)/../operating_system/storage-$(PLATFORM_MODIFIER)/$(CONFIGURATION)/library",
 				);
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
@@ -618,6 +729,7 @@
 				STRINGS_FILE_OUTPUT_ENCODING = "UTF-8";
 				STRIP_INSTALLED_PRODUCT = NO;
 				SYSTEM_HEADER_SEARCH_PATHS = (
+					"$(inherited)",
 					"$(WorkspaceDir)/operating_system/operating_system-$(PLATFORM_MODIFIER)/include",
 					"$(WorkspaceDir)/operating_system/operating_system-$(PLATFORM_MODIFIER)/configuration",
 					"$(WorkspaceDir)/port/include",
@@ -738,7 +850,6 @@
 				LIBRARY_SEARCH_PATHS = (
 					"$(inherited)",
 					"$(WorkspaceDir)/operating_system",
-					"$(WorkspaceDir)/../operating_system/storage-$(PLATFORM_MODIFIER)/$(CONFIGURATION)/library",
 				);
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
@@ -749,6 +860,7 @@
 				STRINGS_FILE_OUTPUT_ENCODING = "UTF-8";
 				STRIP_INSTALLED_PRODUCT = NO;
 				SYSTEM_HEADER_SEARCH_PATHS = (
+					"$(inherited)",
 					"$(WorkspaceDir)/operating_system/operating_system-$(PLATFORM_MODIFIER)/include",
 					"$(WorkspaceDir)/operating_system/operating_system-$(PLATFORM_MODIFIER)/configuration",
 					"$(WorkspaceDir)/port/include",
@@ -829,6 +941,42 @@
 			};
 			name = Release;
 		};
+		CC2BCAD0FF7241F695639D01 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				DEAD_CODE_STRIPPING = NO;
+				EXECUTABLE_EXTENSION = "$(STATIC_LIBRARY_EXTENSION:default=a)";
+				EXECUTABLE_PREFIX = lib;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					CUBE,
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				MACH_O_TYPE = staticlib;
+				PLATFORM_MODIFIER = macos;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		57F8AF85799B44DFB09CB10C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				DEAD_CODE_STRIPPING = NO;
+				EXECUTABLE_EXTENSION = "$(STATIC_LIBRARY_EXTENSION:default=a)";
+				EXECUTABLE_PREFIX = lib;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					CUBE,
+					"NDEBUG=1",
+					"$(inherited)",
+				);
+				MACH_O_TYPE = staticlib;
+				PLATFORM_MODIFIER = macos;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -855,6 +1003,15 @@
 			buildConfigurations = (
 				3FDAC8C2E7966139BCACEE32 /* Debug */,
 				5CDFCA89568FF75AA4F6009A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4DC3FA8DEE7C4DB9A3F59C54 /* Build configuration list for PBXNativeTarget "static_core_graphics" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CC2BCAD0FF7241F695639D01 /* Debug */,
+				57F8AF85799B44DFB09CB10C /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;

@@ -53,6 +53,27 @@
 		9B96DB366E11D492F46DE052 /* dib.h in Headers */ = {isa = PBXBuildFile; fileRef = BE25EB24DA00FCB9CD456A68 /* dib.h */; };
 		2BC3D95E77817F10C0C1F098 /* dib.cpp in Sources */ = {isa = PBXBuildFile; fileRef = D10CF23F557D5C9E268209CB /* dib.cpp */; };
 		3CDAD5A9327AC7D3CCF9CCB3 /* dib.cpp in Sources */ = {isa = PBXBuildFile; fileRef = D10CF23F557D5C9E268209CB /* dib.cpp */; };
+		C0F8485C328B4C1AAB8D25A7 /* pen.h in Headers */ = {isa = PBXBuildFile; fileRef = F834A9E07DA4FA201A5926EC /* pen.h */; };
+		AA4581684CD643C0911F1826 /* path.h in Headers */ = {isa = PBXBuildFile; fileRef = D7D9B8311BAD881079673C0C /* path.h */; };
+		9407FFFF28C6484988864568 /* _.h in Headers */ = {isa = PBXBuildFile; fileRef = C536BC8F33DFB05AD2F67984 /* _.h */; };
+		AE518780E296429F9FA4630F /* font.h in Headers */ = {isa = PBXBuildFile; fileRef = 443D0047918B732276EF9969 /* font.h */; };
+		1343CAE12E3E4F338AEDE255 /* dib.h in Headers */ = {isa = PBXBuildFile; fileRef = BE25EB24DA00FCB9CD456A68 /* dib.h */; };
+		3EF31E75DA834FCCA4005225 /* context.h in Headers */ = {isa = PBXBuildFile; fileRef = ABE9C2B630F86E059F74EE0C /* context.h */; };
+		A5FAEF426BBA44CEA358E46F /* image.h in Headers */ = {isa = PBXBuildFile; fileRef = 376C2EDCD731A26A108C673C /* image.h */; };
+		EFA36B033B724232B1A6E825 /* brush.h in Headers */ = {isa = PBXBuildFile; fileRef = 8DA6B61CF55574958D3F8827 /* brush.h */; };
+		79B7D96E3A0A4426A77F256A /* framework.h in Headers */ = {isa = PBXBuildFile; fileRef = 1C5B6006F6CD0F7C1B9051C0 /* framework.h */; };
+		04EFDBCE5D4D447CB8CE0BFF /* icon.h in Headers */ = {isa = PBXBuildFile; fileRef = 9BD7C8259C8BFCB39C83B414 /* icon.h */; };
+		15C0B9ED53384DB8B6E01BA9 /* brush.cpp in Sources */ = {isa = PBXBuildFile; fileRef = F291EFA2F76F9AE7911D5300 /* brush.cpp */; };
+		FCACC8E48B824D4BB86002BE /* icon.cpp in Sources */ = {isa = PBXBuildFile; fileRef = BA7070DF613D8908FC1338A3 /* icon.cpp */; };
+		5B56FD1B07D7446C8D7B22A4 /* font.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 81ACD0857B7CA747DE9EC224 /* font.cpp */; };
+		8023647D7FBB4C6096F8DE49 /* _.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 876FAF6244E08D7821E2B876 /* _.cpp */; };
+		F33F3FF99CE74BAA945E6E8F /* pen.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 2173AF5E6830DEA0ECCFD834 /* pen.cpp */; };
+		70DC65C4075B440DA262A87A /* path.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 1DD22819C59A7A310407C70E /* path.cpp */; };
+		66603EAA446C4F209A3F1D63 /* _factory.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 311F2E651131160CA9E89BF2 /* _factory.cpp */; };
+		76D11B353B804D4AA8857E83 /* dib.cpp in Sources */ = {isa = PBXBuildFile; fileRef = D10CF23F557D5C9E268209CB /* dib.cpp */; };
+		F0BC143DAD434319B220185C /* image.cpp in Sources */ = {isa = PBXBuildFile; fileRef = D95B02F848768F1B04977195 /* image.cpp */; };
+		3385D324B5144955A5BE3CE3 /* icon.mm in Sources */ = {isa = PBXBuildFile; fileRef = 0D7D2FD72A8FCCF9BA466405 /* icon.mm */; };
+		29A24ADFEE3D4BE1BD8BCE4E /* context.cpp in Sources */ = {isa = PBXBuildFile; fileRef = DCE183899987CD571D67BBEF /* context.cpp */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -69,6 +90,13 @@
 			proxyType = 1;
 			remoteGlobalIDString = D53ED1DF3992A01AC2EB04F1;
 			remoteInfo = core_graphics;
+		};
+		90AC541D51AA427E830414A8 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 84A7A4D7042B7EF7CD258F25 /* static_core_graphics.xcodeproj */;
+			proxyType = 1;
+			remoteGlobalIDString = 9DB698736C1048DBB23251DE;
+			remoteInfo = static_core_graphics;
 		};
 /* End PBXContainerItemProxy section */
 
@@ -102,6 +130,7 @@
 		0CB4C85567D12066154EB1DE /* libcore_foundation.dylib */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.dylib"; path = libcore_foundation.dylib; sourceTree = BUILT_PRODUCTS_DIR; };
 		BE25EB24DA00FCB9CD456A68 /* dib.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = dib.h; sourceTree = "<group>"; };
 		D10CF23F557D5C9E268209CB /* dib.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = dib.cpp; sourceTree = "<group>"; };
+		6A50B6E30ECA4D2EBEBF8C14 /* libstatic_nano_graphics_quartz2d.a */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.dylib"; includeInIndex = 0; path = libstatic_nano_graphics_quartz2d.a; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -134,6 +163,7 @@
 			children = (
 				C08651C5AB825C5EB8444C9C /* libnano_graphics_quartz2d.dylib */,
 				9BD504B5FCAEFD19BD743DDA /* libios_nano_graphics_quartz2d.a */,
+				6A50B6E30ECA4D2EBEBF8C14 /* libstatic_nano_graphics_quartz2d.a */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -223,6 +253,23 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		2B6E767CBF73496BADF006CC /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C0F8485C328B4C1AAB8D25A7 /* pen.h in Headers */,
+				AA4581684CD643C0911F1826 /* path.h in Headers */,
+				9407FFFF28C6484988864568 /* _.h in Headers */,
+				AE518780E296429F9FA4630F /* font.h in Headers */,
+				1343CAE12E3E4F338AEDE255 /* dib.h in Headers */,
+				3EF31E75DA834FCCA4005225 /* context.h in Headers */,
+				A5FAEF426BBA44CEA358E46F /* image.h in Headers */,
+				EFA36B033B724232B1A6E825 /* brush.h in Headers */,
+				79B7D96E3A0A4426A77F256A /* framework.h in Headers */,
+				04EFDBCE5D4D447CB8CE0BFF /* icon.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXHeadersBuildPhase section */
 
 /* Begin PBXNativeTarget section */
@@ -265,6 +312,25 @@
 			productReference = C08651C5AB825C5EB8444C9C /* libnano_graphics_quartz2d.dylib */;
 			productType = "com.apple.product-type.library.dynamic";
 		};
+		6B62B94434B548B5BFDDB1DD /* static_nano_graphics_quartz2d */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 31B95AE0F37042DBB45C171C /* Build configuration list for PBXNativeTarget "static_nano_graphics_quartz2d" */;
+			buildPhases = (
+				2B6E767CBF73496BADF006CC /* Headers */,
+				99FD64907CE74F9D9E863BA1 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				3135C5368B1744649844E78F /* PBXTargetDependency */,
+			);
+			name = static_nano_graphics_quartz2d;
+			packageProductDependencies = (
+			);
+			productName = nano_graphics_quartz2d;
+			productReference = 6A50B6E30ECA4D2EBEBF8C14 /* libstatic_nano_graphics_quartz2d.a */;
+			productType = "com.apple.product-type.library.dynamic";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -301,6 +367,7 @@
 			targets = (
 				D08048DEA9F6E11841C7FE6C /* nano_graphics_quartz2d */,
 				33167C05CDA97E6FF87674F7 /* ios_nano_graphics_quartz2d */,
+				6B62B94434B548B5BFDDB1DD /* static_nano_graphics_quartz2d */,
 			);
 		};
 /* End PBXProject section */
@@ -375,6 +442,24 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		99FD64907CE74F9D9E863BA1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				15C0B9ED53384DB8B6E01BA9 /* brush.cpp in Sources */,
+				FCACC8E48B824D4BB86002BE /* icon.cpp in Sources */,
+				5B56FD1B07D7446C8D7B22A4 /* font.cpp in Sources */,
+				8023647D7FBB4C6096F8DE49 /* _.cpp in Sources */,
+				F33F3FF99CE74BAA945E6E8F /* pen.cpp in Sources */,
+				70DC65C4075B440DA262A87A /* path.cpp in Sources */,
+				66603EAA446C4F209A3F1D63 /* _factory.cpp in Sources */,
+				76D11B353B804D4AA8857E83 /* dib.cpp in Sources */,
+				F0BC143DAD434319B220185C /* image.cpp in Sources */,
+				3385D324B5144955A5BE3CE3 /* icon.mm in Sources */,
+				29A24ADFEE3D4BE1BD8BCE4E /* context.cpp in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
@@ -382,6 +467,11 @@
 			isa = PBXTargetDependency;
 			name = core_graphics;
 			targetProxy = 6A438BFD26BD27B03D4B0FB4 /* PBXContainerItemProxy */;
+		};
+		3135C5368B1744649844E78F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = static_core_graphics;
+			targetProxy = 90AC541D51AA427E830414A8 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
@@ -468,16 +558,14 @@
 					"@executable_path",
 					"@loader_path",
 				);
-				LIBRARY_SEARCH_PATHS = (
-					"$(inherited)",
-					"$(WorkspaceDir)/../operating_system/$(CONFIGURATION)/library",
-				);
+
 				ONLY_ACTIVE_ARCH = YES;
 				OTHER_LDFLAGS = "-all_load";
 				PLATFORM_MODIFIER = macos;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SKIP_INSTALL = YES;
 				SYSTEM_HEADER_SEARCH_PATHS = (
+					"$(inherited)",
 					"$(WorkspaceDir)/operating_system/operating_system-$(PLATFORM_MODIFIER)/include",
 					"$(WorkspaceDir)/operating_system/operating_system-$(PLATFORM_MODIFIER)/configuration",
 					"$(WorkspaceDir)/port/include",
@@ -557,15 +645,13 @@
 					"@executable_path",
 					"@loader_path",
 				);
-				LIBRARY_SEARCH_PATHS = (
-					"$(inherited)",
-					"$(WorkspaceDir)/../operating_system/$(CONFIGURATION)/library",
-				);
+
 				OTHER_LDFLAGS = "-all_load";
 				PLATFORM_MODIFIER = macos;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SKIP_INSTALL = YES;
 				SYSTEM_HEADER_SEARCH_PATHS = (
+					"$(inherited)",
 					"$(WorkspaceDir)/operating_system/operating_system-$(PLATFORM_MODIFIER)/include",
 					"$(WorkspaceDir)/operating_system/operating_system-$(PLATFORM_MODIFIER)/configuration",
 					"$(WorkspaceDir)/port/include",
@@ -628,6 +714,50 @@
 			};
 			name = Release;
 		};
+		0D57AAA3BD73446381159673 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				DEAD_CODE_STRIPPING = NO;
+				EXECUTABLE_EXTENSION = "$(STATIC_LIBRARY_EXTENSION:default=a)";
+				EXECUTABLE_PREFIX = lib;
+				GCC_ENABLE_CPP_EXCEPTIONS = YES;
+				GCC_ENABLE_CPP_RTTI = YES;
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				SKIP_INSTALL = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					CUBE,
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				MACH_O_TYPE = staticlib;
+				PLATFORM_MODIFIER = macos;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		B618C8B966C64E489FBE59AF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				DEAD_CODE_STRIPPING = NO;
+				EXECUTABLE_EXTENSION = "$(STATIC_LIBRARY_EXTENSION:default=a)";
+				EXECUTABLE_PREFIX = lib;
+				GCC_ENABLE_CPP_EXCEPTIONS = YES;
+				GCC_ENABLE_CPP_RTTI = YES;
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				SKIP_INSTALL = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					CUBE,
+					"NDEBUG=1",
+					"$(inherited)",
+				);
+				MACH_O_TYPE = staticlib;
+				PLATFORM_MODIFIER = macos;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -654,6 +784,15 @@
 			buildConfigurations = (
 				CA0420888FB9857361B96A1F /* Debug */,
 				337C9FCCC98023FD919E74B7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		31B95AE0F37042DBB45C171C /* Build configuration list for PBXNativeTarget "static_nano_graphics_quartz2d" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0D57AAA3BD73446381159673 /* Debug */,
+				B618C8B966C64E489FBE59AF /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;

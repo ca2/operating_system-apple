@@ -14,6 +14,9 @@
 		10FC3B3EBCF3285E10C54094 /* window.cpp in Sources */ = {isa = PBXBuildFile; fileRef = E4780A877D423D1C9343A9F5 /* window.cpp */; };
 		31F5AFDAEF1FBDE1B1DE2632 /* acme_window_bridge.cpp in Sources */ = {isa = PBXBuildFile; fileRef = F88D53A098896FDCD0D2EE59 /* acme_window_bridge.cpp */; };
 		8B6C31C5AD7FEFC6A4272B44 /* acme_window_bridge.cpp in Sources */ = {isa = PBXBuildFile; fileRef = F88D53A098896FDCD0D2EE59 /* acme_window_bridge.cpp */; };
+		212765D94C7948AE80C2D068 /* window.cpp in Sources */ = {isa = PBXBuildFile; fileRef = E4780A877D423D1C9343A9F5 /* window.cpp */; };
+		3019D5E659DE4E39A4D3C0AA /* acme_window_bridge.mm in Sources */ = {isa = PBXBuildFile; fileRef = 7E642D61A7AA2B4EBD974E03 /* acme_window_bridge.mm */; };
+		4826BED60BBF4582AB92A922 /* acme_window_bridge.cpp in Sources */ = {isa = PBXBuildFile; fileRef = F88D53A098896FDCD0D2EE59 /* acme_window_bridge.cpp */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -30,6 +33,13 @@
 			proxyType = 1;
 			remoteGlobalIDString = 07ABC36A0E64C62DDF109117;
 			remoteInfo = ios_acme_apple;
+		};
+		BB28ADD401584B3D8B69EB4A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 76811057CC0BD7FB462C4BA3 /* static_acme_apple.xcodeproj */;
+			proxyType = 1;
+			remoteGlobalIDString = 1E8A632FB5CABED6FC8B47D9;
+			remoteInfo = static_acme_apple;
 		};
 /* End PBXContainerItemProxy section */
 
@@ -50,6 +60,7 @@
 		1F39BB577606FDAB54404ADF /* framework.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = framework.h; sourceTree = "<group>"; };
 		984EE86EDE981B5AEE512B81 /* framework.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = framework.cpp; sourceTree = "<group>"; };
 		5EE0CBBBB71FC87779379ED4 /* libios_acme_windowing_kit.a */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.dylib"; includeInIndex = 0; path = libios_acme_windowing_kit.a; sourceTree = BUILT_PRODUCTS_DIR; };
+		33B9C77C947A48E888313C6B /* libstatic_acme_windowing_kit.a */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.dylib"; includeInIndex = 0; path = libstatic_acme_windowing_kit.a; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -101,6 +112,7 @@
 			children = (
 				C137C2F477FA9ABFD5911B46 /* libacme_windowing_kit.dylib */,
 				5EE0CBBBB71FC87779379ED4 /* libios_acme_windowing_kit.a */,
+				33B9C77C947A48E888313C6B /* libstatic_acme_windowing_kit.a */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -135,6 +147,13 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 		D08614E6D9705AADD86244B2 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4568D6BED1A9443283088B6C /* Headers */ = {
 			isa = PBXHeadersBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -185,6 +204,25 @@
 			productReference = 5EE0CBBBB71FC87779379ED4 /* libios_acme_windowing_kit.a */;
 			productType = "com.apple.product-type.library.dynamic";
 		};
+		6EEA631C8CD64094854CE873 /* static_acme_windowing_kit */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 12FC0BEEE8B24335A6DE62C9 /* Build configuration list for PBXNativeTarget "static_acme_windowing_kit" */;
+			buildPhases = (
+				4568D6BED1A9443283088B6C /* Headers */,
+				48A47690F6654B94A9E58370 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F9F8269CF57A4333A798BCFB /* PBXTargetDependency */,
+			);
+			name = static_acme_windowing_kit;
+			packageProductDependencies = (
+			);
+			productName = acme_windowing_kit;
+			productReference = 33B9C77C947A48E888313C6B /* libstatic_acme_windowing_kit.a */;
+			productType = "com.apple.product-type.library.dynamic";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -221,6 +259,7 @@
 			targets = (
 				D520ADF28BBFE17783233876 /* acme_windowing_kit */,
 				7894D802F77C00BDC9F945F3 /* ios_acme_windowing_kit */,
+				6EEA631C8CD64094854CE873 /* static_acme_windowing_kit */,
 			);
 		};
 /* End PBXProject section */
@@ -269,6 +308,16 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		48A47690F6654B94A9E58370 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				212765D94C7948AE80C2D068 /* window.cpp in Sources */,
+				3019D5E659DE4E39A4D3C0AA /* acme_window_bridge.mm in Sources */,
+				4826BED60BBF4582AB92A922 /* acme_window_bridge.cpp in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
@@ -281,6 +330,11 @@
 			isa = PBXTargetDependency;
 			name = ios_acme_apple;
 			targetProxy = 669E74D506D63EC0ABEB979E /* PBXContainerItemProxy */;
+		};
+		F9F8269CF57A4333A798BCFB /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = static_acme_apple;
+			targetProxy = BB28ADD401584B3D8B69EB4A /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
@@ -364,10 +418,7 @@
 				GCC_WARN_UNUSED_FUNCTION = NO;
 				GCC_WARN_UNUSED_VARIABLE = NO;
 				LD_RUNPATH_SEARCH_PATHS = "@executable_path @loader_path";
-				LIBRARY_SEARCH_PATHS = (
-					"$(inherited)",
-					"$(WorkspaceDir)/../operating_system/$(CONFIGURATION)/library",
-				);
+
 				ONLY_ACTIVE_ARCH = YES;
 				OTHER_LDFLAGS = "-all_load";
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -376,6 +427,7 @@
 				SKIP_INSTALL = YES;
 				STRINGS_FILE_OUTPUT_ENCODING = "UTF-8";
 				SYSTEM_HEADER_SEARCH_PATHS = (
+					"$(inherited)",
 					"$(WorkspaceDir)/operating_system/operating_system-$(PLATFORM_MODIFIER)/include",
 					"$(WorkspaceDir)/operating_system/operating_system-$(PLATFORM_MODIFIER)/configuration",
 					"$(WorkspaceDir)/port/include",
@@ -482,10 +534,7 @@
 				GCC_WARN_UNUSED_FUNCTION = NO;
 				GCC_WARN_UNUSED_VARIABLE = NO;
 				LD_RUNPATH_SEARCH_PATHS = "@executable_path @loader_path";
-				LIBRARY_SEARCH_PATHS = (
-					"$(inherited)",
-					"$(WorkspaceDir)/../operating_system/$(CONFIGURATION)/library",
-				);
+
 				OTHER_LDFLAGS = "-all_load";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				RUN_CLANG_STATIC_ANALYZER = NO;
@@ -493,6 +542,7 @@
 				SKIP_INSTALL = YES;
 				STRINGS_FILE_OUTPUT_ENCODING = "UTF-8";
 				SYSTEM_HEADER_SEARCH_PATHS = (
+					"$(inherited)",
 					"$(WorkspaceDir)/operating_system/operating_system-$(PLATFORM_MODIFIER)/include",
 					"$(WorkspaceDir)/operating_system/operating_system-$(PLATFORM_MODIFIER)/configuration",
 					"$(WorkspaceDir)/port/include",
@@ -564,6 +614,42 @@
 			};
 			name = Release;
 		};
+		7828FA11948D4198BEC7E05D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				DEAD_CODE_STRIPPING = NO;
+				EXECUTABLE_EXTENSION = "$(STATIC_LIBRARY_EXTENSION:default=a)";
+				EXECUTABLE_PREFIX = lib;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					CUBE,
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				MACH_O_TYPE = staticlib;
+				PLATFORM_MODIFIER = macos;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		4099774D9E8B4BE1B88BFDD6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				DEAD_CODE_STRIPPING = NO;
+				EXECUTABLE_EXTENSION = "$(STATIC_LIBRARY_EXTENSION:default=a)";
+				EXECUTABLE_PREFIX = lib;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					CUBE,
+					"NDEBUG=1",
+					"$(inherited)",
+				);
+				MACH_O_TYPE = staticlib;
+				PLATFORM_MODIFIER = macos;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -590,6 +676,15 @@
 			buildConfigurations = (
 				16EB72B1F708C75343B9C2E9 /* Debug */,
 				F9852E6EAC31F423358CAE32 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		12FC0BEEE8B24335A6DE62C9 /* Build configuration list for PBXNativeTarget "static_acme_windowing_kit" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7828FA11948D4198BEC7E05D /* Debug */,
+				4099774D9E8B4BE1B88BFDD6 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;

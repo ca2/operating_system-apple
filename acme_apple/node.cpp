@@ -4,6 +4,7 @@
 #include "framework.h"
 #include "node.h"
 #include "acme/operating_system/summary.h"
+#include "acme/operating_system/cpu_features.h"
 #include "acme/platform/system.h"
 
 
@@ -179,6 +180,7 @@ namespace acme_apple
       psummary->m_strSystemFamily = "macos";
       psummary->m_strSystemBranch = "macos";
       psummary->m_strSystemRelease = operating_system_store_release();
+      psummary->m_strSystemArchitecture = ::operating_system::machine_architecture();
       
       apple_operating_system_release(psummary->m_iMajor, psummary->m_iMinor, psummary->m_iPatch);
       
